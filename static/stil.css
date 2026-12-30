@@ -36,3 +36,5 @@ footer{display:flex;flex-wrap:wrap;align-items:center;gap:20px 40px;padding:44px
 @media(max-width:560px){header{gap:8px}.logo span{font-size:18px;max-width:6.5em}header .knopf{padding:8px 14px;font-size:15px}.ablauf ol,.paar{grid-template-columns:1fr}nav a{min-width:38px}.tun .knopf,.tafel .knopf{width:100%}}
 @media(max-width:380px){.logo span{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+/* Наведение: всё, что нажимается, отвечает на мышь */
+@media(hover:hover){.logo:hover,.k-logo:hover{opacity:.78}a[href]:not([class*=knopf],[class*=btn],[class*=logo],:has(img,svg,h3,div)):hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}:where(button:enabled:not([class*=knopf],[class*=btn],[aria-pressed=true])):hover{outline:2px solid currentColor;outline-offset:-2px}}
